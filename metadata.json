@@ -1,0 +1,5 @@
+{
+  "name": "9imam",
+  "description": "A modern web application to manage student registrations and track their monthly payment status. It features search functionality and an intuitive interface for adding, viewing, and editing student records.",
+  "requestFramePermissions": []
+}
